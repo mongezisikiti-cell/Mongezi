@@ -1,0 +1,7 @@
+{
+  "name": "Afrikaans Avontuur: Graad 5",
+  "description": "An interactive WCED Grade 5 Afrikaans learning agent featuring chat, games, puzzles, dance routines, and songs.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
